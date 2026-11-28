@@ -1,0 +1,170 @@
+[
+  {
+    "id": 1,
+    "date": "2026-11-02",
+    "point": "Main Canteen",
+    "category": "Food",
+    "weight": 41.5
+  },
+  {
+    "id": 2,
+    "date": "2026-11-02",
+    "point": "Hostel Block A",
+    "category": "Food",
+    "weight": 33.0
+  },
+  {
+    "id": 3,
+    "date": "2026-11-03",
+    "point": "Library",
+    "category": "Paper",
+    "weight": 12.8
+  },
+  {
+    "id": 4,
+    "date": "2026-11-04",
+    "point": "Admin Block",
+    "category": "Paper",
+    "weight": 9.4
+  },
+  {
+    "id": 5,
+    "date": "2026-11-04",
+    "point": "Main Canteen",
+    "category": "Plastic",
+    "weight": 7.2
+  },
+  {
+    "id": 6,
+    "date": "2026-11-05",
+    "point": "Computer Applications Dept",
+    "category": "E-waste",
+    "weight": 3.1
+  },
+  {
+    "id": 7,
+    "date": "2026-11-06",
+    "point": "Hostel Block A",
+    "category": "Plastic",
+    "weight": 5.6
+  },
+  {
+    "id": 8,
+    "date": "2026-11-07",
+    "point": "Main Canteen",
+    "category": "Glass",
+    "weight": 4.5
+  },
+  {
+    "id": 9,
+    "date": "2026-11-09",
+    "point": "Main Canteen",
+    "category": "Food",
+    "weight": 44.0
+  },
+  {
+    "id": 10,
+    "date": "2026-11-09",
+    "point": "Hostel Block A",
+    "category": "Food",
+    "weight": 36.5
+  },
+  {
+    "id": 11,
+    "date": "2026-11-10",
+    "point": "Library",
+    "category": "Paper",
+    "weight": 14.2
+  },
+  {
+    "id": 12,
+    "date": "2026-11-10",
+    "point": "Admin Block",
+    "category": "Paper",
+    "weight": 10.1
+  },
+  {
+    "id": 13,
+    "date": "2026-11-11",
+    "point": "Main Canteen",
+    "category": "Plastic",
+    "weight": 8.0
+  },
+  {
+    "id": 14,
+    "date": "2026-11-12",
+    "point": "Hostel Block A",
+    "category": "Glass",
+    "weight": 6.3
+  },
+  {
+    "id": 15,
+    "date": "2026-11-13",
+    "point": "Computer Applications Dept",
+    "category": "Paper",
+    "weight": 7.5
+  },
+  {
+    "id": 16,
+    "date": "2026-11-14",
+    "point": "Library",
+    "category": "Plastic",
+    "weight": 4.9
+  },
+  {
+    "id": 17,
+    "date": "2026-11-16",
+    "point": "Main Canteen",
+    "category": "Food",
+    "weight": 39.0
+  },
+  {
+    "id": 18,
+    "date": "2026-11-16",
+    "point": "Hostel Block A",
+    "category": "Food",
+    "weight": 31.5
+  },
+  {
+    "id": 19,
+    "date": "2026-11-17",
+    "point": "Library",
+    "category": "Paper",
+    "weight": 13.6
+  },
+  {
+    "id": 20,
+    "date": "2026-11-18",
+    "point": "Admin Block",
+    "category": "Paper",
+    "weight": 8.8
+  },
+  {
+    "id": 21,
+    "date": "2026-11-18",
+    "point": "Main Canteen",
+    "category": "Plastic",
+    "weight": 6.7
+  },
+  {
+    "id": 22,
+    "date": "2026-11-19",
+    "point": "Computer Applications Dept",
+    "category": "E-waste",
+    "weight": 2.4
+  },
+  {
+    "id": 23,
+    "date": "2026-11-20",
+    "point": "Hostel Block A",
+    "category": "Glass",
+    "weight": 5.2
+  },
+  {
+    "id": 24,
+    "date": "2026-11-27",
+    "point": "Main Canteen",
+    "category": "Paper",
+    "weight": 12.0
+  }
+]
