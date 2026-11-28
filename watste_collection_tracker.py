@@ -201,6 +201,26 @@ def print_records(rows):
     print(f"{len(rows)} record(s), total weight {total:.2f} kg")
 
 
+def print_pickup_notification(records, record):
+    """Show the collected waste and the total for this point and date."""
+    point_records = [
+        item for item in records
+        if item.point == record.point and item.date == record.date
+    ]
+    totals = defaultdict(float)
+    for item in point_records:
+        totals[item.category] += item.weight
+
+    print("\n--- Pickup collected successfully ---")
+    print(f"Collection point: {record.point}")
+    print(f"Date: {record.date}")
+    print("Waste collected at this pickup:")
+    for category in CATEGORIES:
+        if totals[category]:
+            print(f"  {category}: {totals[category]:.2f} kg")
+    print(f"Total collected: {sum(totals.values()):.2f} kg")
+
+
 def print_weekly_summary(totals, start, end):
     """Print the weekly totals table for the week from start to end."""
     grand_total = 0
@@ -238,8 +258,8 @@ def record_pickup(records):
                     date.today())
     record = add_record(records, day, point, category, weight)
     save_records(records)
-    print(f"Saved record #{record.id}: {weight:.2f} kg of {category} "
-          f"from {point} on {day}.")
+    print(f"Saved record #{record.id}.")
+    print_pickup_notification(records, record)
 
 
 def view_records(records):
